@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Life long Learning — a pendulum map</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    html, body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+    }
+    body {
+      margin: 0;
+      font-size: 21px;
+    }
+    .card {
+      width: 1200px;
+      height: 630px;
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      align-items: center;
+      padding: 0 72px 0 80px;
+    }
+    .copy h1 {
+      margin: 0;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 78px;
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+    }
+    .copy p {
+      margin: 18px 0 0;
+      font-style: italic;
+      font-size: 32px;
+    }
+    .poles {
+      margin-top: 36px;
+      display: flex;
+      gap: 28px;
+      font-size: 18px;
+      color: #6f6a62;
+    }
+    .figure {
+      position: relative;
+      height: 480px;
+    }
+    .figure svg {
+      width: 100%;
+      height: 100%;
+    }
+    .pole {
+      position: absolute;
+      top: 28px;
+      font-style: italic;
+      font-size: 22px;
+    }
+    .pole.left { left: 8px; }
+    .pole.right { right: 0; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="copy">
+      <h1>Life long<br>Learning</h1>
+      <p>a pendulum map</p>
+      <div class="poles">
+        <span>universal</span>
+        <span>local</span>
+      </div>
+    </div>
+    <div class="figure">
+      <span class="pole left">formal</span>
+      <span class="pole right">non-formal</span>
+      <svg viewBox="0 0 360 480" aria-hidden="true">
+        <line x1="180" y1="36" x2="180" y2="444" stroke="#1c1b19" stroke-width="1.25"/>
+        <line x1="48" y1="444" x2="312" y2="444" stroke="#1c1b19" stroke-width="1.25"/>
+        <polyline points="312,444 300,438 300,450" fill="none" stroke="#1c1b19" stroke-width="1.25"/>
+        <ellipse cx="196" cy="250" rx="78" ry="86" fill="none" stroke="#3f3b36" stroke-width="1" opacity="0.45"/>
+        <ellipse cx="196" cy="250" rx="86" ry="94" fill="none" stroke="#3f3b36" stroke-width="1" opacity="0.28"/>
+        <line x1="180" y1="36" x2="248" y2="292" stroke="#1c1b19" stroke-width="1.25"/>
+        <circle cx="180" cy="36" r="3" fill="#1c1b19"/>
+        <circle cx="248" cy="292" r="9" fill="#9a4e3c" stroke="#1c1b19" stroke-width="1.25"/>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

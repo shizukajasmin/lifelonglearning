@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efe6">
+  <meta name="description" content="学校の学びと、学校の外の学びを、年齢ごとに並べる振り子です。">
+  <title>生涯学習の振り子</title>
+  <meta property="og:title" content="生涯学習の振り子">
+  <meta property="og:description" content="学校の学びと、学校の外の学びを、年齢ごとに並べる振り子です。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lifelong-pendulum.apps.grok.bot">
+  <meta property="og:image" content="https://lifelong-pendulum.apps.grok.bot/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="生涯学習の振り子">
+  <meta name="twitter:description" content="学校の学びと、学校の外の学びを、年齢ごとに並べる振り子です。">
+  <meta name="twitter:image" content="https://lifelong-pendulum.apps.grok.bot/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23f3efe6' width='32' height='32'/%3E%3Ccircle cx='16' cy='21' r='3.2' fill='%239a4e3c'/%3E%3Cline x1='16' y1='5' x2='16' y2='21' stroke='%231c1b19' stroke-width='1'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/noto-serif-jp-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-en" lang="en">English</button>
+      <button type="button" id="lang-ja" lang="ja" aria-pressed="true">日本語</button>
+    </div>
+    <header>
+      <h1>生涯学習の振り子</h1>
+      <p class="intro">
+        <span class="term">フォーマル・エデュケーション</span>は、学校や大学で行われる学びです。
+        <span class="term">ノンフォーマル・エデュケーション</span>は、学校の外で計画された学びです。
+      </p>
+    </header>
+
+    <div class="layout">
+      <section class="form" aria-label="学びの一覧">
+        <ol id="rows"></ol>
+        <div class="hobbies">
+          <h2>趣味・社会的な経験</h2>
+          <form id="hobby-form" class="hobby-form">
+            <input id="hobby-input" type="text" maxlength="18" placeholder="ヨガ" aria-label="話題" autocomplete="off">
+            <label>から <select id="new-from" aria-label="はじめの年齢"></select></label>
+            <label>まで <select id="new-to" aria-label="おわりの年齢"></select></label>
+            <button type="submit">追加</button>
+          </form>
+          <ul id="hobby-list"></ul>
+        </div>
+      </section>
+
+      <section class="map" aria-label="振り子">
+        <div class="stage">
+          <canvas id="chart" aria-label="フォーマルとノンフォーマルのあいだを揺れる振り子"></canvas>
+        </div>
+        <div class="actions">
+          <button type="button" id="play" class="clay">再生</button>
+          <button type="button" id="png">画像を保存</button>
+          <button type="button" id="share">リンクをコピー</button>
+          <button type="button" id="example">ジャスミンの例</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
